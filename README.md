@@ -1,25 +1,15 @@
 <p align="center">
-  <img src="assets/github/banner.jpg" height="300px" alt="DitherMe banner">
+  <img src="assets/github/banner.png" alt="DitherMe banner">
 </p>
 
 <h1 align="center">DitherMe</h1>
 
 <p align="center">
-    <a href="https://tauri.app/">
-      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri">
-    </a>
-    <a href="https://www.rust-lang.org/">
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-    </a>
-    <a href="https://svelte.dev/">
-      <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte">
-    </a>
-    <a href="https://github.com/joshuavanderpoll/DitherMe/blob/main/LICENSE">
-        <img src="https://img.shields.io/badge/license-009dff?style=for-the-badge" alt="license" />
-    </a>
-    <a href="https://github.com/joshuavanderpoll/DitherMe/releases">
-        <img src="https://img.shields.io/badge/Download-32cd32?style=for-the-badge" alt="download" />
-    </a>
+  <a href="https://tauri.app/"><img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri"></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"></a>
+  <a href="https://svelte.dev/"><img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte"></a>
+  <a href="https://github.com/joshuavanderpoll/DitherMe/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-009dff?style=for-the-badge" alt="license"></a>
+  <a href="https://github.com/joshuavanderpoll/DitherMe/releases"><img src="https://img.shields.io/badge/Download-32cd32?style=for-the-badge" alt="download"></a>
 </p>
 
 DitherMe applies dithering effects to images and GIFs, the glitchy black-and-white look from Watch Dogs 2's DedSec hacks. It's a desktop app built with Tauri. The image pipeline and all dithering algorithms are written in Rust.
