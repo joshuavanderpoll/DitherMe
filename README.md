@@ -43,6 +43,12 @@ Grab a build for your platform from the [releases page](https://github.com/joshu
 - Windows: run the `.msi` installer.
 - macOS: open the `.dmg` and drag DitherMe to Applications.
 
+New releases include a `SHA256SUMS` file and a signed build provenance attestation. To check a download:
+
+```bash
+gh attestation verify <file> --repo joshuavanderpoll/DitherMe
+```
+
 ## Build from source
 
 You need Rust, Node.js, pnpm, and the [Tauri prerequisites](https://tauri.app/start/prerequisites/) for your OS.

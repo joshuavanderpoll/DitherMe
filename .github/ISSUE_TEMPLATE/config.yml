@@ -1,0 +1,4 @@
+contact_links:
+  - name: Security problem
+    url: https://github.com/joshuavanderpoll/DitherMe/security/advisories/new
+    about: Report vulnerabilities privately, not as a public issue.
